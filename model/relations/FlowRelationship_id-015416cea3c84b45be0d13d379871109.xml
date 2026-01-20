@@ -1,0 +1,12 @@
+<archimate:FlowRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="TCP"
+    id="id-015416cea3c84b45be0d13d379871109">
+  <source
+      xsi:type="archimate:CommunicationNetwork"
+      href="CommunicationNetwork_id-debcfe723a22401bb4682db27196700b.xml#id-debcfe723a22401bb4682db27196700b"/>
+  <target
+      xsi:type="archimate:Device"
+      href="Device_id-04c262ddcb084df7832b388e60e0438e.xml#id-04c262ddcb084df7832b388e60e0438e"/>
+</archimate:FlowRelationship>
