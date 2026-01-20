@@ -1,0 +1,12 @@
+<archimate:FlowRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Данные заявки"
+    id="id-22989f54f9e14e3d81ed310e291c5499">
+  <source
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-45d275d59abb4792911b8b34ec85a0c1.xml#id-45d275d59abb4792911b8b34ec85a0c1"/>
+  <target
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-8d96d9a5ef9a43e68d60e6d6085f8ffa.xml#id-8d96d9a5ef9a43e68d60e6d6085f8ffa"/>
+</archimate:FlowRelationship>

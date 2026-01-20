@@ -1,0 +1,12 @@
+<archimate:FlowRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="PUSH &quot;Скоро начнется заправка&quot;"
+    id="id-1debca285fff447dac9e1afcf1522f23">
+  <source
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-fecedad11d694ff58701322060748959.xml#id-fecedad11d694ff58701322060748959"/>
+  <target
+      xsi:type="archimate:BusinessActor"
+      href="BusinessActor_id-109b7e47ea9b44fdbde3300c50d15514.xml#id-109b7e47ea9b44fdbde3300c50d15514"/>
+</archimate:FlowRelationship>

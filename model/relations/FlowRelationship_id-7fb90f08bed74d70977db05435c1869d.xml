@@ -1,0 +1,12 @@
+<archimate:FlowRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Сообщение &quot;Заявка оформлена&quot;"
+    id="id-7fb90f08bed74d70977db05435c1869d">
+  <source
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-c5357c9aff6c4268b5041c6e9fd274e0.xml#id-c5357c9aff6c4268b5041c6e9fd274e0"/>
+  <target
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-fecedad11d694ff58701322060748959.xml#id-fecedad11d694ff58701322060748959"/>
+</archimate:FlowRelationship>

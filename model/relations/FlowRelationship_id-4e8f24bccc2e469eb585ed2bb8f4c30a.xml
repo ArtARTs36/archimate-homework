@@ -1,0 +1,12 @@
+<archimate:FlowRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Статус заявки"
+    id="id-4e8f24bccc2e469eb585ed2bb8f4c30a">
+  <source
+      xsi:type="archimate:Device"
+      href="Device_id-a162a8de8cb04530b93f6e05a7df5210.xml#id-a162a8de8cb04530b93f6e05a7df5210"/>
+  <target
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-45d275d59abb4792911b8b34ec85a0c1.xml#id-45d275d59abb4792911b8b34ec85a0c1"/>
+</archimate:FlowRelationship>

@@ -1,0 +1,12 @@
+<archimate:FlowRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Отправка формы заявки"
+    id="id-c3fc3c8c92c24f1f83530388e3c88e6e">
+  <source
+      xsi:type="archimate:BusinessActor"
+      href="BusinessActor_id-109b7e47ea9b44fdbde3300c50d15514.xml#id-109b7e47ea9b44fdbde3300c50d15514"/>
+  <target
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-fecedad11d694ff58701322060748959.xml#id-fecedad11d694ff58701322060748959"/>
+</archimate:FlowRelationship>
